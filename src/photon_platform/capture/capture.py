@@ -1,11 +1,12 @@
-import gi
-import subprocess
-from pathlib import Path
-import time
 import re
+import subprocess
+import time
+from pathlib import Path
+
+import gi
 
 gi.require_version("Gst", "1.0")
-from gi.repository import Gst, GLib
+from gi.repository import Gst
 
 Gst.init(None)
 
@@ -40,7 +41,7 @@ def configure_mic_pipeline(output_file: Path, device=DEFAULT_MIC):
         f"pulsesrc device={device} ! "
         f"volume volume=1.5 ! "
         f"audioconvert ! opusenc ! oggmux ! "
-        f"filesink location={str(output_file)}"
+        f"filesink location={output_file!s}"
     )
     return Gst.parse_launch(pipeline_cmd)
 
@@ -48,7 +49,7 @@ def configure_screen_pipeline(output_file: Path):
     pipeline_cmd = (
         f"ximagesrc use-damage=0 startx=0 starty=768 endx=1919 endy=1847 ! "
         f"videoconvert ! vp8enc cpu-used=4 target-bitrate=2000000 ! matroskamux ! "
-        f"filesink location={str(output_file)}"
+        f"filesink location={output_file!s}"
     )
     return Gst.parse_launch(pipeline_cmd)
 
@@ -57,7 +58,7 @@ def configure_system_audio_pipeline(output_file: Path, device=DEFAULT_SYSTEM_AUD
         f"pulsesrc device={device} ! "
         f"volume volume=0.7 ! "
         f"audioconvert ! opusenc ! oggmux ! "
-        f"filesink location={str(output_file)}"
+        f"filesink location={output_file!s}"
     )
     return Gst.parse_launch(pipeline_cmd)
 
@@ -66,7 +67,7 @@ def configure_system_screen_audio_pipeline(output_file: Path, audio_device=DEFAU
         f"ximagesrc use-damage=0 startx=0 starty=768 endx=1919 endy=1847 ! "
         f"videoconvert ! vp8enc cpu-used=4 target-bitrate=2000000 ! queue ! mux. "
         f"pulsesrc device={audio_device} ! audioconvert ! opusenc ! queue ! mux. "
-        f"matroskamux name=mux ! filesink location={str(output_file)}"
+        f"matroskamux name=mux ! filesink location={output_file!s}"
     )
     return Gst.parse_launch(pipeline_cmd)
 

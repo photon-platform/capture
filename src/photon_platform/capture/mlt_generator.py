@@ -1,9 +1,10 @@
-from jinja2 import Environment, FileSystemLoader, select_autoescape
-from pathlib import Path
 import datetime
 import hashlib
-import subprocess
 import os
+import subprocess
+from pathlib import Path
+
+from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 
 def launch_shotcut(mlt_file_path):

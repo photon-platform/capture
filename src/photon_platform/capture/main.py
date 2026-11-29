@@ -1,20 +1,23 @@
 import argparse
 import datetime
-from pathlib import Path
 import threading
+from pathlib import Path
+
 import gi
+
 gi.require_version("Gst", "1.0")
-from gi.repository import Gst, GLib
 import time
+
+from gi.repository import GLib, Gst
 
 # Use relative imports within the package
 from .capture import (
+    clean_mic_audio,
+    combine_video_system_audio,
     configure_mic_pipeline,
     configure_screen_pipeline,
     configure_system_audio_pipeline,
     display_elapsed_time,
-    clean_mic_audio,
-    combine_video_system_audio,
     slugify,
 )
 from .mlt_generator import generate_mlt_file, launch_shotcut
