@@ -1,0 +1,223 @@
+{
+  "schema": "photon.card.v1",
+  "site": {
+    "org": "photon-platform",
+    "org_name": "PHOTON",
+    "repo": "capture",
+    "repo_name": "capture",
+    "title": "platform • capture",
+    "base_url": "https://photon-platform.github.io/capture",
+    "github_url": "https://github.com/photon-platform/capture",
+    "emblem": "https://photon-platform.github.io/capture/_static/logo.png"
+  },
+  "cards": {
+    "about": {
+      "id": "about",
+      "docname": "about",
+      "type": "article",
+      "title": "about",
+      "url": "https://photon-platform.github.io/capture/about.html",
+      "description": "I have always been deeply interested in architecture and have had the privilege of practicing it in many different domains.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/capture/_static/logo.png",
+      "image_alt": "about",
+      "labels": [
+        "about"
+      ]
+    },
+    "changelog": {
+      "id": "changelog",
+      "docname": "changelog",
+      "type": "article",
+      "title": "Changelog",
+      "url": "https://photon-platform.github.io/capture/changelog.html",
+      "description": "Ensure canonical PHOTON Platform logo.png and favicon.ico brand assets are provisioned in docsrc/_static/ and rendered in site headers and browser tabs.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/capture/_static/logo.png",
+      "image_alt": "Changelog"
+    },
+    "connect": {
+      "id": "connect",
+      "docname": "connect",
+      "type": "article",
+      "title": "connect",
+      "url": "https://photon-platform.github.io/capture/connect.html",
+      "description_source": "empty",
+      "emblem": "https://photon-platform.github.io/capture/_static/logo.png",
+      "image_alt": "connect"
+    },
+    "demos/demo": {
+      "id": "demos/demo",
+      "docname": "demos/demo",
+      "type": "article",
+      "title": "demo",
+      "url": "https://photon-platform.github.io/capture/demos/demo.html",
+      "description_source": "empty",
+      "emblem": "https://photon-platform.github.io/capture/_static/logo.png",
+      "image_alt": "demo"
+    },
+    "demos/index": {
+      "id": "demos/index",
+      "docname": "demos/index",
+      "type": "article",
+      "title": "demos",
+      "url": "https://photon-platform.github.io/capture/demos/",
+      "description_source": "empty",
+      "emblem": "https://photon-platform.github.io/capture/_static/logo.png",
+      "image_alt": "demos"
+    },
+    "glossary": {
+      "id": "glossary",
+      "docname": "glossary",
+      "type": "article",
+      "title": "glossary",
+      "url": "https://photon-platform.github.io/capture/glossary.html",
+      "description": "an example of how to structure a glossary item",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/capture/_static/logo.png",
+      "image_alt": "glossary"
+    },
+    "index": {
+      "id": "index",
+      "docname": "index",
+      "type": "project",
+      "title": "capture",
+      "url": "https://photon-platform.github.io/capture/",
+      "description": "capture and process media",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/capture/_static/logo.png",
+      "image_alt": "capture"
+    },
+    "intro": {
+      "id": "intro",
+      "docname": "intro",
+      "type": "article",
+      "title": "<no title>",
+      "url": "https://photon-platform.github.io/capture/intro.html",
+      "description": "capture and process media",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/capture/_static/logo.png",
+      "image_alt": "<no title>"
+    },
+    "log/index": {
+      "id": "log/index",
+      "docname": "log/index",
+      "type": "article",
+      "title": "log",
+      "url": "https://photon-platform.github.io/capture/log/",
+      "description_source": "empty",
+      "emblem": "https://photon-platform.github.io/capture/_static/logo.png",
+      "image_alt": "log"
+    },
+    "mission/index": {
+      "id": "mission/index",
+      "docname": "mission/index",
+      "type": "article",
+      "title": "mission",
+      "url": "https://photon-platform.github.io/capture/mission/",
+      "description_source": "empty",
+      "emblem": "https://photon-platform.github.io/capture/_static/logo.png",
+      "image_alt": "mission"
+    },
+    "modules/api/index": {
+      "id": "modules/api/index",
+      "docname": "modules/api/index",
+      "type": "article",
+      "title": "API Reference",
+      "url": "https://photon-platform.github.io/capture/modules/api/",
+      "description": "This page contains auto-generated API reference documentation 1.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/capture/_static/logo.png",
+      "image_alt": "API Reference"
+    },
+    "modules/api/photon_platform/capture/__main__/index": {
+      "id": "modules/api/photon_platform/capture/__main__/index",
+      "docname": "modules/api/photon_platform/capture/__main__/index",
+      "type": "article",
+      "title": "photon_platform.capture.__main__",
+      "url": "https://photon-platform.github.io/capture/modules/api/photon_platform/capture/__main__/",
+      "description": "The package entry point into the application.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/capture/_static/logo.png",
+      "image_alt": "photon_platform.capture.__main__"
+    },
+    "modules/api/photon_platform/capture/app/index": {
+      "id": "modules/api/photon_platform/capture/app/index",
+      "docname": "modules/api/photon_platform/capture/app/index",
+      "type": "article",
+      "title": "photon_platform.capture.app",
+      "url": "https://photon-platform.github.io/capture/modules/api/photon_platform/capture/app/",
+      "description": "run the main app",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/capture/_static/logo.png",
+      "image_alt": "photon_platform.capture.app"
+    },
+    "modules/api/photon_platform/capture/capture/index": {
+      "id": "modules/api/photon_platform/capture/capture/index",
+      "docname": "modules/api/photon_platform/capture/capture/index",
+      "type": "article",
+      "title": "photon_platform.capture.capture",
+      "url": "https://photon-platform.github.io/capture/modules/api/photon_platform/capture/capture/",
+      "description": "DEFAULT_SYSTEM_AUDIO",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/capture/_static/logo.png",
+      "image_alt": "photon_platform.capture.capture"
+    },
+    "modules/api/photon_platform/capture/main/index": {
+      "id": "modules/api/photon_platform/capture/main/index",
+      "docname": "modules/api/photon_platform/capture/main/index",
+      "type": "article",
+      "title": "photon_platform.capture.main",
+      "url": "https://photon-platform.github.io/capture/modules/api/photon_platform/capture/main/",
+      "description": "DEFAULT_SESSIONS_DIR",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/capture/_static/logo.png",
+      "image_alt": "photon_platform.capture.main"
+    },
+    "modules/api/photon_platform/capture/mlt_generator/index": {
+      "id": "modules/api/photon_platform/capture/mlt_generator/index",
+      "docname": "modules/api/photon_platform/capture/mlt_generator/index",
+      "type": "article",
+      "title": "photon_platform.capture.mlt_generator",
+      "url": "https://photon-platform.github.io/capture/modules/api/photon_platform/capture/mlt_generator/",
+      "description": "launch_shotcut(mlt_file_path)",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/capture/_static/logo.png",
+      "image_alt": "photon_platform.capture.mlt_generator"
+    },
+    "modules/index": {
+      "id": "modules/index",
+      "docname": "modules/index",
+      "type": "article",
+      "title": "modules",
+      "url": "https://photon-platform.github.io/capture/modules/",
+      "description": "A unified and enhanced media production workflow.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/capture/_static/logo.png",
+      "image_alt": "modules"
+    },
+    "todos/index": {
+      "id": "todos/index",
+      "docname": "todos/index",
+      "type": "article",
+      "title": "todos",
+      "url": "https://photon-platform.github.io/capture/todos/",
+      "description_source": "empty",
+      "emblem": "https://photon-platform.github.io/capture/_static/logo.png",
+      "image_alt": "todos"
+    },
+    "usage/index": {
+      "id": "usage/index",
+      "docname": "usage/index",
+      "type": "article",
+      "title": "usage",
+      "url": "https://photon-platform.github.io/capture/usage/",
+      "description_source": "empty",
+      "emblem": "https://photon-platform.github.io/capture/_static/logo.png",
+      "image_alt": "usage"
+    }
+  },
+  "labels": {
+    "about": "about"
+  }
+}
