@@ -8,3 +8,6 @@ dist/
 __pycache__
 tags
 *_test/
+.venv/
+.pytest_cache/
+.ruff_cache/
